@@ -22,3 +22,5 @@ Usage: `python3 main.py` copies `PREDICTED.json` to
 `/output/PREDICTED.json`. Live trading commands are listed in
 `main.py` and need `PREDICTED_API_KEY` in the environment. All trading
 is paper money on predicted.gg; no real funds are involved.
+
+Entry for [make.fun predicted predictions week 01](https://make.fun/bounty/predicted-predictions-week-01).

@@ -1,3 +1,7 @@
+![make.fun](https://make.fun/badge/predicted-predictions-week-01.svg)
+![rank](https://make.fun/badge/predicted-predictions-week-01/QueenLing317/oxygen-predict-bot/rank.svg)
+![reward](https://make.fun/badge/predicted-predictions-week-01/QueenLing317/oxygen-predict-bot/reward.svg)
+
 # oxygen-predict-bot
 
 Conservative prediction market paper-trading bot for predicted.gg, entered in the
